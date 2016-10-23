@@ -17,6 +17,7 @@ Temas:
 ### Puerta AND
 
 En el git podeis encontrar el fichero para ICEstudio, el testbech para testear y aquí os dejo la imagen de la simulación.
+
 Proyecto en IceStudio y simulacion en GTKwave [gitHub](https://github.com/jjviton/CursoLogica/tree/master/AND)
 
 ![](https://github.com/jjviton/CursoLogica/blob/master/Imagenes/and.jpg)
