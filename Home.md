@@ -13,6 +13,7 @@ Temas:
 
 
 
+
 ***
 ### ENTORNO ICESTUDIO.  Puerta AND
 
@@ -32,3 +33,4 @@ Haciendo un poco de historia y de manera reducida, tenemos por un lado el desarr
 
 ***
 
+                                                                                                     jjviton 2016
