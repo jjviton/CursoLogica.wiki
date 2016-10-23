@@ -8,6 +8,7 @@ Temas:
 * Descripción del sistema de simulacion basado en Icestudio usando puertas lógicas básicas.
 * Sistema binario
 * Algebra de Boole.
+* ...
 
 
 
