@@ -14,7 +14,7 @@ Temas:
 
 
 ***
-# Puerta AND
+### Puerta AND
 
 En el git podeis encontrar el fichero para ICEstudio, el testbech para testear y aquí os dejo la imagen de la simulación.
 
