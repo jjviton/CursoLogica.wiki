@@ -1,1 +1,1 @@
-Introducción a Lógica y conmutación.
+Introducción a Lógica y Conmutación.
