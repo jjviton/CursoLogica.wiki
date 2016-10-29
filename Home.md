@@ -17,10 +17,11 @@ Temas:
 ***
 ### ENTORNO ICESTUDIO.  Puerta AND
 
-En el git podeis encontrar el fichero para ICEstudio, el testbech para testear y aquí os dejo la imagen de la simulación.
+En el git podeis encontrar el fichero para ICEstudio y el testbech para testear. Aquí os dejo la imagen de la simulación.
 
 Proyecto en IceStudio y simulacion en GTKwave [gitHub](https://github.com/jjviton/CursoLogica/tree/master/AND)
 
+Toda la informacion sobre Icestudio y Apio, la encontrais en los tutoriales: [FPGA war](http://fpgawars.github.io/)
 ![](https://github.com/jjviton/CursoLogica/blob/master/Imagenes/and.jpg)
 ***
 
