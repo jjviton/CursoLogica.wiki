@@ -21,7 +21,8 @@ En el git podeis encontrar el fichero para ICEstudio y el testbech para testear.
 
 Proyecto en IceStudio y simulacion en GTKwave [gitHub](https://github.com/jjviton/CursoLogica/tree/master/AND)
 
-Toda la informacion sobre Icestudio y Apio, la encontrais en los tutoriales: [FPGA war](http://fpgawars.github.io/)
+Toda la informacion sobre Icestudio y Apio, la encontrais en los tutoriales: [FPGAwars](http://fpgawars.github.io/)
+
 ![](https://github.com/jjviton/CursoLogica/blob/master/Imagenes/and.jpg)
 ***
 
