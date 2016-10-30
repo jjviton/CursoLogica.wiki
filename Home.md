@@ -37,6 +37,7 @@ Haciendo un poco de historia y de manera reducida, tenemos por un lado el desarr
 
 ### ALGEBRA DE BOOLE (Las matemáticas sustentan todo)
 Ahora que sabemos que trabajamos con dos niveles lógicos (o de tensión on/off), necesitábamos herramientas para hacer cálculos y empezar a diseñar sistemas inteligentes. Las matemáticas nos ofrecen estas herramientas, [sistema binario](https://es.wikipedia.org/wiki/Sistema_binario), este sistema representa los números como ceros y unos. Luego tenemos la aritmética binaria que nos define como operar con los números binarios y el [Algebra de Boole](http://www.uhu.es/rafael.lopezahumada/descargas/tema3_fund_0405.pdf) que nos permite trabajar con números y variables, para solucionar problemas.
+Dejémonos de teoría y a probar la FPGA, vamos a comprobar la veracidad de los teoremas del álgebra de Boole.
 
 
 
