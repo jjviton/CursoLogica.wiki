@@ -35,4 +35,9 @@ Haciendo un poco de historia y de manera reducida, tenemos por un lado el desarr
 
 ***
 
+### ALGEBRA DE BOOLE (Las matematicas explican todo)
+En 
+
+***
+
                                         jjviton 2016
