@@ -5,7 +5,7 @@ Vamos a desarrollar aquí una intro sencilla que nos de idea de como funciona el
 
 Temas:
 
-* Descripción del sistema de simulacion basado en Icestudio usando puertas lógicas básicas.
+* Descripción del sistema de simulación basado en Icestudio usando puertas lógicas básicas.
 * Sistema binario. Aritmética binaria
 * Algebra de Boole.
 * ...
