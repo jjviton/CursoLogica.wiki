@@ -40,11 +40,11 @@ Ahora que sabemos que trabajamos con dos niveles lógicos (o de tensión 5volt/0
 Dejémonos de teoría y a probar la FPGA, vamos a comprobar la veracidad de los teoremas del álgebra de Boole.
 Las operaciones básicas del Algebra de Boole son tres: suma//OR//unión, producto//AND//intersección y negación.
 
-###  **1.- Suma.OR.Union**
+###  **1.- Suma.OR.Unión**
 
 ![](https://github.com/jjviton/CursoLogica/blob/master/Imagenes/or_tabla.png)
 
-_**Proyecto en ICEStudio y simulacion gtkwave:**_ [iceStudio](https://github.com/jjviton/CursoLogica/tree/master/OR)
+_**Proyecto en ICEStudio y simulación gtkwave:**_ [iceStudio](https://github.com/jjviton/CursoLogica/tree/master/OR)
 
 ![](https://github.com/jjviton/CursoLogica/blob/master/Imagenes/or_ice.png)
 ![](https://github.com/jjviton/CursoLogica/blob/master/Imagenes/or.png)
