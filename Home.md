@@ -44,7 +44,7 @@ Las operaciones básicas del Algebra de Boole son tres: suma//OR//unión, produc
 
 ![](https://github.com/jjviton/CursoLogica/blob/master/Imagenes/or_tabla.png)
 
-Proyecto en ICEStudio y simulacion gtkwave: [iceStudio](https://github.com/jjviton/CursoLogica/tree/master/OR)
+_**Proyecto en ICEStudio y simulacion gtkwave:**_ [iceStudio](https://github.com/jjviton/CursoLogica/tree/master/OR)
 
 ![](https://github.com/jjviton/CursoLogica/blob/master/Imagenes/or_ice.png)
 ![](https://github.com/jjviton/CursoLogica/blob/master/Imagenes/or.png)
