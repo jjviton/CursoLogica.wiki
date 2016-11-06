@@ -42,11 +42,10 @@ Las operaciones básicas del Algebra de Boole son tres: suma//OR//unión, produc
 
 1.- Suma.OR.Union
 
-**A + B** 
-0 + 0 = 0
-0 + 1 = 1
-1 + 0 = 1
-1 + 1 = 1 
+![](https://github.com/jjviton/CursoLogica/blob/master/Imagenes/or_tabla.png)
+![](https://github.com/jjviton/CursoLogica/blob/master/Imagenes/or_ice.png)
+![](https://github.com/jjviton/CursoLogica/blob/master/Imagenes/or.png)
+
 
 
 ***
