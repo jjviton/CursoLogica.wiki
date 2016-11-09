@@ -55,7 +55,7 @@ _**Proyecto en ICEStudio y simulación gtkwave:**_ [iceStudio](https://github.co
 ***
 
 
-###  **1.- Producto.AND.Intersección**
+###  **2.- Producto.AND.Intersección**
 
 ![](https://github.com/jjviton/CursoLogica/blob/master/Imagenes/and_tabla.png)
 
@@ -63,6 +63,19 @@ _**Proyecto en ICEStudio y simulación gtkwave:**_ [iceStudio](https://github.co
 
 ![](https://github.com/jjviton/CursoLogica/blob/master/Imagenes/and_ice.png)
 ![](https://github.com/jjviton/CursoLogica/blob/master/Imagenes/and.jpg)
+
+
+
+***
+
+###  **3.- Negación.NOT.**
+
+![](https://github.com/jjviton/CursoLogica/blob/master/Imagenes/not_tabla.png)
+
+_**Proyecto en ICEStudio y simulación gtkwave:**_ [iceStudio](https://github.com/jjviton/CursoLogica/tree/master/NOT)
+
+![](https://github.com/jjviton/CursoLogica/blob/master/Imagenes/not_ice.png)
+![](https://github.com/jjviton/CursoLogica/blob/master/Imagenes/not.jpg)
 
 
 
