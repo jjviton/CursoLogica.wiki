@@ -75,7 +75,7 @@ _**Proyecto en ICEStudio y simulación gtkwave:**_ [iceStudio](https://github.co
 _**Proyecto en ICEStudio y simulación gtkwave:**_ [iceStudio](https://github.com/jjviton/CursoLogica/tree/master/NOT)
 
 ![](https://github.com/jjviton/CursoLogica/blob/master/Imagenes/not_ice.png)
-![](https://github.com/jjviton/CursoLogica/blob/master/Imagenes/not.jpg)
+![](https://github.com/jjviton/CursoLogica/blob/master/Imagenes/not.png)
 
 
 
