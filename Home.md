@@ -61,8 +61,8 @@ _**Proyecto en ICEStudio y simulación gtkwave:**_ [iceStudio](https://github.co
 
 _**Proyecto en ICEStudio y simulación gtkwave:**_ [iceStudio](https://github.com/jjviton/CursoLogica/tree/master/AND)
 
-![](https://github.com/jjviton/CursoLogica/blob/master/Imagenes/AND_ice.png)
-![](https://github.com/jjviton/CursoLogica/blob/master/Imagenes/AND.png)
+![](https://github.com/jjviton/CursoLogica/blob/master/Imagenes/and_ice.png)
+![](https://github.com/jjviton/CursoLogica/blob/master/Imagenes/and.jpg)
 
 
 
