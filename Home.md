@@ -54,4 +54,20 @@ _**Proyecto en ICEStudio y simulación gtkwave:**_ [iceStudio](https://github.co
 
 ***
 
+
+###  **1.- Producto.AND.Intersección**
+
+![](https://github.com/jjviton/CursoLogica/blob/master/Imagenes/and_tabla.png)
+
+_**Proyecto en ICEStudio y simulación gtkwave:**_ [iceStudio](https://github.com/jjviton/CursoLogica/tree/master/AND)
+
+![](https://github.com/jjviton/CursoLogica/blob/master/Imagenes/AND_ice.png)
+![](https://github.com/jjviton/CursoLogica/blob/master/Imagenes/AND.png)
+
+
+
+***
+
+
+
                                         jjviton 2016
