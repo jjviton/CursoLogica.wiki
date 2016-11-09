@@ -77,9 +77,12 @@ _**Proyecto en ICEStudio y simulación gtkwave:**_ [iceStudio](https://github.co
 ![](https://github.com/jjviton/CursoLogica/blob/master/Imagenes/not_ice.png)
 ![](https://github.com/jjviton/CursoLogica/blob/master/Imagenes/not.png)
 
-
+***
 
 ***
+
+### PROPIEDADES DEL ALGEBRA DE BOOLE 
+  Vamos a demostrar las propiedades Conmutativa, Distributiva y Asociativa.
 
 
 
