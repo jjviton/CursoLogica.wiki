@@ -94,6 +94,14 @@ _**Proyecto en ICEStudio y simulación gtkwave:**_ [iceStudio](https://github.co
 ![](https://github.com/jjviton/CursoLogica/blob/master/Imagenes/leyes.png)
 
 
+DISTRIBUTIVA ----------------------------------------------------------------
+
+![](https://github.com/jjviton/CursoLogica/blob/master/Imagenes/leyes_ice.png)
+
+_**Proyecto en ICEStudio y simulación gtkwave:**_ [iceStudio](https://github.com/jjviton/CursoLogica/tree/master/Leyes)
+
+![](https://github.com/jjviton/CursoLogica/blob/master/Imagenes/leyes.png)
+
 
 
 
