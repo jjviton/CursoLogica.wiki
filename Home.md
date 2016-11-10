@@ -85,11 +85,11 @@ _**Proyecto en ICEStudio y simulación gtkwave:**_ [iceStudio](https://github.co
   Vamos a demostrar las propiedades Conmutativa, Distributiva y Asociativa.
 
 
-![](https://github.com/jjviton/CursoLogica/blob/master/Imagenes/leyes.png)
-
-_**Proyecto en ICEStudio y simulación gtkwave:**_ [iceStudio](https://github.com/jjviton/CursoLogica/tree/master/leyes)
-
 ![](https://github.com/jjviton/CursoLogica/blob/master/Imagenes/leyes_ice.png)
+
+_**Proyecto en ICEStudio y simulación gtkwave:**_ [iceStudio](https://github.com/jjviton/CursoLogica/tree/master/Leyes)
+
+![](https://github.com/jjviton/CursoLogica/blob/master/Imagenes/leyes.png)
 
 
 
