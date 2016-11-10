@@ -105,4 +105,8 @@ _**Proyecto en ICEStudio y simulación gtkwave:**_ [iceStudio](https://github.co
 
 
 
+ Leyes de morgan A + B = A · B
+ A · B = A + B
+
+
                                         jjviton 2016
