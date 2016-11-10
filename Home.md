@@ -86,7 +86,7 @@ _**Proyecto en ICEStudio y simulación gtkwave:**_ [iceStudio](https://github.co
 
 
 ASOCIATIVA DE LA SUMA  ------------------------------------------------------
------------------------------------------------------------------------------
+
 ![](https://github.com/jjviton/CursoLogica/blob/master/Imagenes/leyes_ice.png)
 
 _**Proyecto en ICEStudio y simulación gtkwave:**_ [iceStudio](https://github.com/jjviton/CursoLogica/tree/master/Leyes)
