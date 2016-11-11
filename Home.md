@@ -120,8 +120,8 @@ _**Proyecto en ICEStudio y simulación gtkwave:**_ [iceStudio](https://github.co
 **3.- LEYES DE MORGAN ----------------------------------------------------------------**
 
 Las leyes de Morgan son dos:
-         (A+B)! = A! * B! 
-         (A*B)! = A! + B!
+primera: (A+B)! = A! * B! 
+segunda: (A*B)! = A! + B!
 
 ![](https://github.com/jjviton/CursoLogica/blob/master/Imagenes/leyes_morgan_ice.png)
 
