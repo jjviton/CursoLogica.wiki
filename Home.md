@@ -104,9 +104,15 @@ _**Proyecto en ICEStudio y simulación gtkwave:**_ [iceStudio](https://github.co
 
 
 
+LEYES DE MORGAN ----------------------------------------------------------------
 
- Leyes de morgan A + B = A · B
- A · B = A + B
+![](https://github.com/jjviton/CursoLogica/blob/master/Imagenes/leyes_morgan_ice.png)
+
+_**Proyecto en ICEStudio y simulación gtkwave:**_ [iceStudio](https://github.com/jjviton/CursoLogica/tree/master/LeyesMorgan)
+
+![](https://github.com/jjviton/CursoLogica/blob/master/Imagenes/leyes_morgan.png)
+
+
 
 
                                         jjviton 2016
