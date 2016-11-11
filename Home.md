@@ -85,7 +85,7 @@ _**Proyecto en ICEStudio y simulación gtkwave:**_ [iceStudio](https://github.co
   Vamos a demostrar las propiedades Conmutativa, Distributiva y Asociativa.[slide](http://es.slideshare.net/edgar19121/algebra-de-boole-y-simplificacion-logica)
 
 
-ASOCIATIVA DE LA SUMA  ------------------------------------------------------
+**ASOCIATIVA DE LA SUMA  ------------------------------------------------------**
 
 ![](https://github.com/jjviton/CursoLogica/blob/master/Imagenes/leyes_ice.png)
 
@@ -94,7 +94,7 @@ _**Proyecto en ICEStudio y simulación gtkwave:**_ [iceStudio](https://github.co
 ![](https://github.com/jjviton/CursoLogica/blob/master/Imagenes/leyes.png)
 
 
-DISTRIBUTIVA ----------------------------------------------------------------
+**DISTRIBUTIVA ----------------------------------------------------------------**
 
 ![](https://github.com/jjviton/CursoLogica/blob/master/Imagenes/leyes_ice.png)
 
@@ -104,7 +104,7 @@ _**Proyecto en ICEStudio y simulación gtkwave:**_ [iceStudio](https://github.co
 
 
 
-LEYES DE MORGAN ----------------------------------------------------------------
+**LEYES DE MORGAN ----------------------------------------------------------------**
 
 ![](https://github.com/jjviton/CursoLogica/blob/master/Imagenes/leyes_morgan_ice.png)
 
