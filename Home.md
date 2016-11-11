@@ -104,7 +104,7 @@ _**Proyecto en ICEStudio y simulación gtkwave:**_ [iceStudio](https://github.co
 
 
 
-**  3.- LEYES DE MORGAN ----------------------------------------------------------------**
+**  3 LEYES DE MORGAN ----------------------------------------------------------------**
 
 ![](https://github.com/jjviton/CursoLogica/blob/master/Imagenes/leyes_morgan_ice.png)
 
