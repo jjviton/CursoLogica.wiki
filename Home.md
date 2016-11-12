@@ -121,7 +121,7 @@ _**Proyecto en ICEStudio y simulación gtkwave:**_ [iceStudio](https://github.co
 
 Las leyes de Morgan son dos:
 
-**primera: (A+B)! = A! * B!** 
+`**primera: (A+B)! = A! * B!** `
 
 **segunda: (A*B)! = A! + B!**
 
