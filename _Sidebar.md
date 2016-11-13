@@ -1,1 +1,1 @@
-hola side bar
+Leyes de Morgan.
