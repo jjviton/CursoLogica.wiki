@@ -134,4 +134,9 @@ _**Proyecto en ICEStudio y simulación gtkwave:**_ [iceStudio](https://github.co
 **`segunda: (A*B)! = A! + B!`** 
 ![](https://github.com/jjviton/CursoLogica/blob/master/Imagenes/leyes_morgan2_ice.png)
 
+
+
+### TABLA DE LA VERDAD (...)
+En un lugar de la mancha,
+
                                         jjviton 2016
