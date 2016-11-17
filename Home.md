@@ -156,6 +156,8 @@ Podemos hacer el estudio de las tablas en dos sentidos, o bien tenemos un circui
 |Brrrr     | 0 / 16
 
 
+_**Proyecto en ICEStudio y simulación gtkwave:**
+[iceStudio](https://github.com/jjviton/CursoLogica/tree/master/tablaVerdad_I)
 ![](https://github.com/jjviton/CursoLogica/blob/master/Imagenes/tablaVerdad_I.png)
 
 
