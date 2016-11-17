@@ -160,7 +160,7 @@ _**Proyecto en ICEStudio y simulación gtkwave:**_
 [iceStudio](https://github.com/jjviton/CursoLogica/tree/master/tablaVerdad_I)
 ![](https://github.com/jjviton/CursoLogica/blob/master/Imagenes/tablaVerdad_I.png)
 
-![](https://github.com/jjviton/CursoLogica/blob/master/Imagenes/tablaVerdad_I_simu.png)
+![](https://github.com/jjviton/CursoLogica/blob/master/Imagenes/verdad_I_simu.png)
 
 
 *2.- De las matemáticas al circuito*
