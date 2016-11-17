@@ -144,6 +144,21 @@ _**Proyecto en ICEStudio y simulación gtkwave:**_ [iceStudio](https://github.co
 Pasando a circuitos un poco más grandes y complejos, vamos a ver la tabla de la verdad. Estas tablas definen el comportamiento de un circuito nos dicen el valor que tomarán las salidas en función de las entradas. 
 Podemos hacer el estudio de las tablas en dos sentidos, o bien tenemos un circuito de puertas lógica del que tenemos que encontrar su tabla, o bien de una tabla de funcionamiento encontrar el circuito de puertas.
 
+*1.- Del circuito a las matemáticas*
+
+![](tabla01.jpg)
+![](https://github.com/jjviton/CursoLogica/blob/master/Imagenes/tabla01.jpg)
+
+| xxxxxxx  | yyy
+|----------|-----------
+|Pkkk      | 14 / 96
+|Plll      | 6 / 160
+|Brrrr     | 0 / 16
+
+
+*2.- De las matemáticas al circuito*
+
+
 
 
                                         jjviton 2016
