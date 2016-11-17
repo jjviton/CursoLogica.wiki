@@ -141,7 +141,10 @@ _**Proyecto en ICEStudio y simulación gtkwave:**_ [iceStudio](https://github.co
 
 
 ### TABLA DE LA VERDAD (...)
-En un lugar de la mancha,
+Pasando a circuitos un poco más grandes y complejos, vamos a ver la tabla de la verdad. Estas tablas definen el comportamiento de un circuito nos dicen el valor que tomarán las salidas en función de las entradas. 
+Podemos hacer el estudio de las tablas en dos sentidos, o bien tenemos un circuito de puertas lógica del que tenemos que encontrar su tabla, o bien de una tabla de funcionamiento encontrar el circuito de puertas.
+
+
 
                                         jjviton 2016
 ***
