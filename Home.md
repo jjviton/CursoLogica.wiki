@@ -1,4 +1,4 @@
-#  `CURSO DE LOGICA & CONMUTACION`
+#  `CURSO DE LOGICA & ELECTRONICA DIGITAL`
 
 Estos días que estamos trabajando en popularizar el conocimiento de las FPGA para crear nuestros propios chips (similar a como realizamos nuestras propias piezas con las impresoras 3D) necesitamos conocer un poco de la base teórico matemática que sustenta este proyecto.
 Vamos a desarrollar aquí una intro sencilla que nos de idea de como funciona el sistema binario y la electrónica asociada... que como sabemos es la base de los sistemas digitales y ordenadores.
