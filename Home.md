@@ -149,9 +149,9 @@ Podemos hacer el estudio de las tablas en dos sentidos, o bien tenemos un circui
 ![](tabla01.jpg)
 ![](https://github.com/jjviton/CursoLogica/blob/master/Imagenes/tabla01.jpg)
 
-| xxxxxxx  | yyy
-|----------|-----------
-|Pkkk      | 14 / 96
+| A  B  C  | out
+|----------|-----
+| 0  0  0  | 0
 |Plll      | 6 / 160
 |Brrrr     | 0 / 16
 
