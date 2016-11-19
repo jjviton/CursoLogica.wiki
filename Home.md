@@ -150,9 +150,10 @@ Podemos hacer el estudio de las tablas en dos sentidos, o bien tenemos un circui
 ![](https://github.com/jjviton/CursoLogica/blob/master/Imagenes/tabla01.jpg)
 
 TABLA DE LA VERDAD DEL CIRCUITO
+
 Con esta tabla calculamos el valor de la salida del circuito para todos los posibles valores que tomen las entradas. Por tener orden en las entradas y garantizar que cubrimos todas las posibilidades, codificamos en binario la secuencia de números 1, 2, 3, 4, 5, 6, 7.
 
-| A  B  C  | out
+| A  B  C  | out(F)
 |----------|---
 | 0  0  0  |  1
 | 0  0  1  |  0
