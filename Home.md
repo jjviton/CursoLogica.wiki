@@ -153,6 +153,8 @@ TABLA DE LA VERDAD DEL CIRCUITO
 
 Con esta tabla calculamos el valor de la salida del circuito para todos los posibles valores que tomen las entradas. Por tener orden en las entradas y garantizar que cubrimos todas las posibilidades, codificamos en binario la secuencia de números 1, 2, 3, 4, 5, 6, 7.
 
+Aquí os dejo la tabla y el circuito simulado, también el proyecto para la Icestudio.
+
 | A  B  C  | out(F)
 |----------|---
 | 0  0  0  |  1
@@ -173,7 +175,16 @@ _**Proyecto en ICEStudio y simulación gtkwave:**_
 ![](https://github.com/jjviton/CursoLogica/blob/master/Imagenes/verdad_I_simu.png)
 
 
-*2.- De las matemáticas al circuito*
+
+
+
+*2.- De las especificaciones al circuito*
+
+En otras ocasiones tenemos que hacer el circuito digital que se ajuste a los requisitos de un proyecto, tendremos entonces que identificar entradas y para todos sus estados colocar el valor de la salida... con esta información calcularemos el circuito digital que tendremos que montar.
+
+Ejemplo: "Tenemos que diseñar el circuito digital para controlar un ascensor de tres plantas"
+
+![](http://olmo.pntic.mec.es/jmarti50/logo/logo12.gif)
 
 
 
