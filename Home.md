@@ -186,8 +186,33 @@ Ejemplo: "Tenemos que diseñar el circuito digital para controlar un ascensor de
 
 ![](http://olmo.pntic.mec.es/jmarti50/logo/logo12.gif)
 
+Aquí os dejo la tabla y el circuito simulado, también el proyecto para la Icestudio.
+
+| I1  I2  I3  I4  I5  I6  | Q1   Q2
+|-------------------------|---------
+| 0   0   0   0   0   0   |  1   0
+| 0   0   0   0   0   1   |  0
+| 0   0   0   0   1   0   |
+| 0   0   0   0   1   1   |
+| 0   0   0   1   0   0   |
+| 0   0   0   1   0   1   |
+| 0   0   0   1   1   0   |
+| 0   0   0   1   1   1   |
+
+| 0  1  0  |  1
+| 0  1  1  |  1
+| 1  0  0  |  0
+| 1  0  1  |  1
+| 1  1  0  |  1
+| 1  1  1  |  1
 
 
+
+
+
+
+
+Puertas NAND.NOR
 
                                         jjviton 2016
 ***
