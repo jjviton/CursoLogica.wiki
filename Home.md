@@ -185,32 +185,18 @@ En otras ocasiones tenemos que hacer el circuito digital que se ajuste a los req
 Ejemplo: Sistema de votacion automático para consejo de Administracion. 
 En un consejo de administracion de una empresa, los votos de los consegeros son tan valiosos como porcentajes de aciones tiene de la empresa. Solo salen aprobadas las propuestas que superan el 50% de las acciones.
 
-
-
 ![](https://github.com/jjviton/CursoLogica/blob/master/Imagenes/votacion.png)
 
 
-![](https://github.com/jjviton/CursoLogica/blob/master/Imagenes/votaciontabla.png)
-Aquí os dejo la tabla y el circuito simulado, también el proyecto para la Icestudio.
+La tabla de la verdad del cto de electronica digital, muestra que la salida solo se pone a valor '1' si la suma de porcentage de los socios que votan a favro sobrepasa el 50%.
 
-| I1   I2   I3   I4   I5   I6  | Q1    Q2
-|-------------------------|---------
-| 0   0   0   0   0   1   |  0  0
-| 0   0   0   0   0   1   |  0  0
-| 0   0   0   0   1   0   |
-| 0   0   0   0   1   1   |
-| 0   0   0   1   0   0   |
-| 0   0   0   1   0   1   |
-| 0   0   0   1   1   0   |
-| 0   0   0   1   1   1   |
-| 0   0   1   0   0   1   |  0  0
-| 0   0   1   0   0   1   |  0  0
-| 0   0   1   0   1   0   |
-| 0   0   1   0   1   1   |
-| 0   0   1   1   0   0   |
-| 0   0   1   1   0   1   |
-| 0   0   1   1   1   0   |
-| 0   0   1   1   1   1   |
+![](https://github.com/jjviton/CursoLogica/blob/master/Imagenes/votaciontabla.png)
+
+
+La conversion de la tabla a cto sería:
+
+
+
 
 
 
