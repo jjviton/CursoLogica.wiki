@@ -199,7 +199,8 @@ exiten dos posibilidades, que se llaman formas canonigas.
 1.- Primera forma canóniga. Suma de prodcutos, AKA minterms.... tomamos de la tabla las filas que dan salida TRUE y representamos el valor de las señales de entrada para dicha salida. Sumando todas las filas que dan resultado TRUE (o posivito o uno o nivel alto) tenemos la implementacion del circuito.
 
 S= m6 + m7 + m8 + m12 + m13 + m14 + m15 + m16
-S = (/A * B * /C * D) + (/A * B * C * /D) + (/A * B * C * D) +(A * /B * C * D)+(A * B * /C * /D)+(A * B * /C * D)+(A * B * C * /D)+(A * B * C * D)
+
+S = (/A * B * /C * D)+(/A * B * C * /D)+(/A * B * C * D) +(A * /B * C * D)+(A * B * /C * /D)+(A * B * /C * D)+(A * B * C * /D)+(A * B * C * D)
 
 
 
@@ -208,6 +209,7 @@ S = (/A * B * /C * D) + (/A * B * C * /D) + (/A * B * C * D) +(A * /B * C * D)+(
 Multiplicamos todas las filas que dan resultado FALSE (0)TRUE. Negamos las variables que están a UNO en la fila y tenemos la descripción del cto del circuito.
 
 S= M1 * M2 * M3 * M4 * M5 * M9 * M10 * M11
+
 S = (A + B + C + D)*(A + B + C + /D)*(A + B + /C + D)*(A + B + /C + /D)*(A + /B + C + D)*(/A + B + C + D)*(/A + B + C + /D)*(/A + B + /C + D)
 
 
