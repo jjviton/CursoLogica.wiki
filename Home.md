@@ -182,10 +182,15 @@ _**Proyecto en ICEStudio y simulación gtkwave:**_
 
 En otras ocasiones tenemos que hacer el circuito digital que se ajuste a los requisitos de un proyecto, tendremos entonces que identificar entradas y para todos sus estados colocar el valor de la salida... con esta información calcularemos el circuito digital que tendremos que montar.
 
-Ejemplo: "Tenemos que diseñar el circuito digital para controlar un ascensor de tres plantas"
+Ejemplo: Sistema de votacion automático para consejo de Administracion. 
+En un consejo de administracion de una empresa, los votos de los consegeros son tan valiosos como porcentajes de aciones tiene de la empresa. Solo salen aprobadas las propuestas que superan el 50% de las acciones.
 
-![](http://olmo.pntic.mec.es/jmarti50/logo/logo12.gif)
 
+
+![](https://github.com/jjviton/CursoLogica/blob/master/Imagenes/votacion.png)
+
+
+![](https://github.com/jjviton/CursoLogica/blob/master/Imagenes/votaciontabla.png)
 Aquí os dejo la tabla y el circuito simulado, también el proyecto para la Icestudio.
 
 | I1   I2   I3   I4   I5   I6  | Q1    Q2
