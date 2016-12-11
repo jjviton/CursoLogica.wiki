@@ -182,25 +182,27 @@ _**Proyecto en ICEStudio y simulación gtkwave:**_
 
 En otras ocasiones tenemos que hacer el circuito digital que se ajuste a los requisitos de un proyecto, tendremos entonces que identificar entradas y para todos sus estados colocar el valor de la salida... con esta información calcularemos el circuito digital que tendremos que montar.
 
-Ejemplo: Sistema de votacion automático para consejo de Administracion. 
-En un consejo de administracion de una empresa, los votos de los consegeros son tan valiosos como porcentajes de aciones tiene de la empresa. Solo salen aprobadas las propuestas que superan el 50% de las acciones.
+**Ejemplo:** 
+
+Sistema de votación automático para consejo de Administración. 
+En un consejo de administración de una empresa, los votos de los consejeros son tan valiosos como porcentajes de acciones tiene de la empresa cada consejero. Solo salen aprobadas las propuestas que superan el 50% de las acciones.
 
 ![](https://github.com/jjviton/CursoLogica/blob/master/Imagenes/votacion.png)
 
 
-La tabla de la verdad del cto de electronica digital, muestra que la salida solo se pone a valor '1' si la suma de porcentage de los socios que votan a favro sobrepasa el 50%.
+La tabla de la verdad del cto de electrónica digital, muestra que la salida solo se pone a valor '1' si la suma de porcentaje de los socios que votan a favor sobrepasa el 50%.
 
 ![](https://github.com/jjviton/CursoLogica/blob/master/Imagenes/votaciontabla.png)
 
 
-ahora con esta tabla de la verdad y la teoría que hemos aprendido pasamos a calcualr los circuitos combinacionales/digitales que representan esa tabla. 
-exiten dos posibilidades, que se llaman formas canonigas.
+Ahora con esta tabla de la verdad y la teoría que hemos aprendido pasamos a calcular los circuitos combinacionales/digitales que representan esa tabla. 
+existen dos posibilidades, que se llaman formas canónigas.
 
-1.- Primera forma canóniga. Suma de prodcutos, AKA minterms.... tomamos de la tabla las filas que dan salida TRUE y representamos el valor de las señales de entrada para dicha salida. Sumando todas las filas que dan resultado TRUE (o posivito o uno o nivel alto) tenemos la implementacion del circuito.
+1.- Primera forma canóniga. Suma de productos, AKA __minterms__.... tomamos de la tabla las filas que dan salida TRUE (1) y representamos el valor de las señales de entrada para dicha salida. Sumando todas las filas que dan resultado TRUE (1) y tenemos la implementación del circuito. ( cada combinación de entradas que da resultado positivo, ordenamos todas las entradas, invirtiendo las que tiene valor cero y dejando son invertir las que toman valor uno para conseguir la salida deseada, esto se ve mejor analizando el ejemplo) 
 
 S= m6 + m7 + m8 + m12 + m13 + m14 + m15 + m16
 
-S = (/A * B * /C * D)+(/A * B * C * /D)+(/A * B * C * D) +(A * /B * C * D)+(A * B * /C * /D)+(A * B * /C * D)+(A * B * C * /D)+(A * B * C * D)
+S = (A! * B * C! * D)+(A! * B * C * D!)+(A! * B * C * D) +(A * B! * C * D)+(A * B * C! * D!)+(A * B * C! * D)+(A * B * C * D!)+(A * B * C * D)
 
 
 
@@ -210,7 +212,7 @@ Multiplicamos todas las filas que dan resultado FALSE (0)TRUE. Negamos las varia
 
 S= M1 * M2 * M3 * M4 * M5 * M9 * M10 * M11
 
-S = (A + B + C + D)*(A + B + C + /D)*(A + B + /C + D)*(A + B + /C + /D)*(A + /B + C + D)*(/A + B + C + D)*(/A + B + C + /D)*(/A + B + /C + D)
+S = (A + B + C + D)*(A + B + C + D!)*(A + B + C! + D)*(A + B + C! + D!)*(A + B! + C + D)*(A! + B + C + D)*(A! + B + C + D!)*(A! + B + C! + D)
 
 
 
