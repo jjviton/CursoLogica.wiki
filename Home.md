@@ -216,6 +216,9 @@ S= M1 * M2 * M3 * M4 * M5 * M9 * M10 * M11
 
 S = (A + B + C + D)*(A + B + C + D!)*(A + B + C! + D)*(A + B + C! + D!)*(A + B! + C + D)*(A! + B + C + D)*(A! + B + C + D!)*(A! + B + C! + D)
 
+
+Primera forma canóniga en ICESTUDIO [project](https://github.com/jjviton/CursoLogica/tree/master/minterm)
+
 ![](https://github.com/jjviton/CursoLogica/blob/master/Imagenes/votacion_ice.png)
 
 
