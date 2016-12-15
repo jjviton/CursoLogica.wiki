@@ -185,7 +185,7 @@ En otras ocasiones tenemos que hacer el circuito digital que se ajuste a los req
 **Ejemplo:** 
 
 Sistema de votación automático para consejo de Administración. 
-En un consejo de administración de una empresa, los votos de los consejeros son tan valiosos como porcentajes de acciones tiene de la empresa cada consejero. Solo salen aprobadas las propuestas que superan el 50% de las acciones.
+En un consejo de administración de una empresa, los votos de los consejeros son tan valiosos como porcentajes de acciones tiene de la empresa cada consejero. Solo salen aprobadas las propuestas que superan el 50% de los apoyos.
 
 ![](https://github.com/jjviton/CursoLogica/blob/master/Imagenes/votacion.png)
 
@@ -200,9 +200,9 @@ existen dos posibilidades, que se llaman formas canónigas.
 
 1.- Primera forma canóniga. Suma de productos, AKA __minterms__.... tomamos de la tabla las filas que dan salida TRUE (1) y representamos el valor de las señales de entrada para dicha salida. Sumando todas las filas que dan resultado TRUE (1) y tenemos la implementación del circuito. ( cada combinación de entradas que da resultado positivo, ordenamos todas las entradas, invirtiendo las que tiene valor cero y dejando son invertir las que toman valor uno para conseguir la salida deseada, esto se ve mejor analizando el ejemplo) 
 
-S= m6 + m7 + m8 + m12 + m13 + m14 + m15 + m16
+S= m6 + m7 + m8 +
 
-S = (A! * B * C! * D)+(A! * B * C * D!)+(A! * B * C * D) +(A * B! * C * D)+(A * B * C! * D!)+(A * B * C! * D)+(A * B * C * D!)+(A * B * C * D)
+S = (A! * B * C! * D)+(A! * B * C * D!)+
 
 
 
