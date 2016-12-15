@@ -182,10 +182,10 @@ _**Proyecto en ICEStudio y simulación gtkwave:**_
 
 En otras ocasiones tenemos que hacer el circuito digital que se ajuste a los requisitos de un proyecto, tendremos entonces que identificar entradas y para todos sus estados colocar el valor de la salida... con esta información calcularemos el circuito digital que tendremos que montar.
 
-**Ejemplo:** 
+**Ejemplo: SISTEMA DE VOTACION** 
 
 Sistema de votación automático para consejo de Administración. 
-En un consejo de administración de una empresa, los votos de los consejeros son tan valiosos como porcentajes de acciones tiene de la empresa cada consejero. Solo salen aprobadas las propuestas que superan el 50% de los apoyos.
+En un consejo de administración de una empresa, los votos de los consejeros son tan valiosos como porcentajes de acciones tiene de la empresa cada consejero. Solo salen aprobadas las propuestas que superan el 50% de los apoyos durante la votación, fabricaremos un sistema con tres pulsadores (uno para cada votante) y una luz que anuncia la aprobación de la propuesta.
 
 ![](https://github.com/jjviton/CursoLogica/blob/master/Imagenes/votacion.png)
 
@@ -196,25 +196,30 @@ La tabla de la verdad del cto de electrónica digital, muestra que la salida sol
 
 
 Ahora con esta tabla de la verdad y la teoría que hemos aprendido pasamos a calcular los circuitos combinacionales/digitales que representan esa tabla. 
-existen dos posibilidades, que se llaman formas canónigas.
+Existen dos versiones del cto hardware basado en puertas lógicas que cumplen con esta tabla de la verdad, que se llaman **formas canónigas**.
 
-1.- Primera forma canóniga. Suma de productos, AKA __minterms__.... tomamos de la tabla las filas que dan salida TRUE (1) y representamos el valor de las señales de entrada para dicha salida. Sumando todas las filas que dan resultado TRUE (1) y tenemos la implementación del circuito. ( cada combinación de entradas que da resultado positivo, ordenamos todas las entradas, invirtiendo las que tiene valor cero y dejando son invertir las que toman valor uno para conseguir la salida deseada, esto se ve mejor analizando el ejemplo) 
+1.- Primera forma canóniga. Suma de productos, AKA __minterms__. Tomamos de la tabla las filas que dan salida TRUE (1) y representamos el valor de las señales de entrada para dicha salida. Sumando todas las filas que dan resultado TRUE (1)  tendremos la implementación del circuito. 
+Para cada combinación que da resultado positivo, ordenamos todas las entradas multiplicandolas. Invirtiendo las que tiene valor cero y dejando sin invertir las que toman valor uno para conseguir la salida deseada, esto se ve mejor analizando el ejemplo) 
 
-S= m6 + m7 + m8 +
+S= s4 + s5 + s6 + s7
 
-S = (A! * B * C! * D)+(A! * B * C * D!)+
-
-
-
+S = (A * B! * C!)+(A * B! * C)+(A * B * C!)+(A * B * C)
 
 
-2.- Segunda forma canóniga. productos de sumas, AKA maxterms.... tomamos de la tabla las filas que dan salida FALSE (0), negamos las variables qeu estan a CERO en la fila y representamos el valor de las señales de entrada para dicha salida. 
+
+
+
+2.- Segunda forma canóniga. productos de sumas, AKA __maxterms__.Tomamos de la tabla las filas que dan salida FALSE (0) y representamos el valor de las señales de entrada para dicha salida. Multiplicando todas las filas que dan resultado (0)  tendremos la implementación del circuito. 
+Para cada combinación que da resultado cero, ordenamos todas las entradas sumandoles. Invirtiendo las que tiene valor uno y dejando sin invertir las que toman valor cero. 
+
+
+... tomamos de la tabla las filas que dan salida FALSE (0), negamos las variables qeu estan a CERO en la fila y representamos el valor de las señales de entrada para dicha salida. 
 
 Multiplicamos todas las filas que dan resultado FALSE (0)TRUE. Negamos las variables que están a UNO en la fila y tenemos la descripción del cto del circuito.
 
-S= M1 * M2 * M3 * M4 * M5 * M9 * M10 * M11
+S= S0 * S1 * S2 * S3
 
-S = (A + B + C + D)*(A + B + C + D!)*(A + B + C! + D)*(A + B + C! + D!)*(A + B! + C + D)*(A! + B + C + D)*(A! + B + C + D!)*(A! + B + C! + D)
+S = (A + B + C)*(A + B + C!)*(A + B! + C)*(A + B! + C!)
 
 
 Primera forma canóniga en ICESTUDIO [project](https://github.com/jjviton/CursoLogica/tree/master/minterm)
@@ -235,8 +240,17 @@ Primera forma canóniga en ICESTUDIO [project](https://github.com/jjviton/CursoL
 
 ***
 
+Con esto terminamos esta primera parte del curso de electrónica Digital.
+en próximas entregas, analizaremos:
 
-Puertas NAND.NOR
+
+Simplificación de tablas de la verdad por método de Karnau
+Implementación de circuitos con solo puertas NAND or puertas NOR
+Ctos secuenciales
+
+
+
+
 
                                         jjviton 2016
 ***
