@@ -206,7 +206,9 @@ S = (A! * B * C! * D)+(A! * B * C * D!)+
 
 
 
-2.- Segunda forma canóniga. prodcutos de sumas, AKA maxterms.... tomamos de la tabla las filas que dan salida FALSE (0), negamos las variables qeu estan a CERO en la fila y representamos el valor de las señales de entrada para dicha salida. 
+
+
+2.- Segunda forma canóniga. productos de sumas, AKA maxterms.... tomamos de la tabla las filas que dan salida FALSE (0), negamos las variables qeu estan a CERO en la fila y representamos el valor de las señales de entrada para dicha salida. 
 
 Multiplicamos todas las filas que dan resultado FALSE (0)TRUE. Negamos las variables que están a UNO en la fila y tenemos la descripción del cto del circuito.
 
@@ -214,7 +216,7 @@ S= M1 * M2 * M3 * M4 * M5 * M9 * M10 * M11
 
 S = (A + B + C + D)*(A + B + C + D!)*(A + B + C! + D)*(A + B + C! + D!)*(A + B! + C + D)*(A! + B + C + D)*(A! + B + C + D!)*(A! + B + C! + D)
 
-
+![](https://github.com/jjviton/CursoLogica/blob/master/Imagenes/votacion_ice.png)
 
 
 
