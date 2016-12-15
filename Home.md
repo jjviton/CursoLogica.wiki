@@ -182,9 +182,12 @@ _**Proyecto en ICEStudio y simulación gtkwave:**_
 
 En otras ocasiones tenemos que hacer el circuito digital que se ajuste a los requisitos de un proyecto, tendremos entonces que identificar entradas y para todos sus estados colocar el valor de la salida... con esta información calcularemos el circuito digital que tendremos que montar.
 
+
+
 **Ejemplo: SISTEMA DE VOTACION** 
 
 Sistema de votación automático para consejo de Administración. 
+
 En un consejo de administración de una empresa, los votos de los consejeros son tan valiosos como porcentajes de acciones tiene de la empresa cada consejero. Solo salen aprobadas las propuestas que superan el 50% de los apoyos durante la votación, fabricaremos un sistema con tres pulsadores (uno para cada votante) y una luz que anuncia la aprobación de la propuesta.
 
 ![](https://github.com/jjviton/CursoLogica/blob/master/Imagenes/votacion3.png)
@@ -213,10 +216,6 @@ S = (A * B! * C!)+(A * B! * C)+(A * B * C!)+(A * B * C)
 Para cada combinación que da resultado cero, ordenamos todas las entradas sumandoles. Invirtiendo las que tiene valor uno y dejando sin invertir las que toman valor cero. 
 
 
-... tomamos de la tabla las filas que dan salida FALSE (0), negamos las variables qeu estan a CERO en la fila y representamos el valor de las señales de entrada para dicha salida. 
-
-Multiplicamos todas las filas que dan resultado FALSE (0)TRUE. Negamos las variables que están a UNO en la fila y tenemos la descripción del cto del circuito.
-
 S= S0 * S1 * S2 * S3
 
 S = (A + B + C)*(A + B + C!)*(A + B! + C)*(A + B! + C!)
@@ -241,13 +240,13 @@ Este ejercicio no lo voy a simular, acabo de recibir mi placa iCE alhambra y lo 
 
 ***
 
-Con esto terminamos esta primera parte del curso de electrónica Digital.
-en próximas entregas, analizaremos:
+**Con esto terminamos esta primera parte del curso de electrónica Digital.**
+**en próximas entregas, analizaremos:**
 
 
-Simplificación de tablas de la verdad por método de Karnau
-Implementación de circuitos con solo puertas NAND or puertas NOR
-Ctos secuenciales
+**Simplificación de tablas de la verdad por método de Karnau**
+**Implementación de circuitos con solo puertas NAND or puertas NOR**
+**Ctos secuenciales**
 
 
 
