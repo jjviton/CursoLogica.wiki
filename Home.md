@@ -187,7 +187,7 @@ En otras ocasiones tenemos que hacer el circuito digital que se ajuste a los req
 Sistema de votación automático para consejo de Administración. 
 En un consejo de administración de una empresa, los votos de los consejeros son tan valiosos como porcentajes de acciones tiene de la empresa cada consejero. Solo salen aprobadas las propuestas que superan el 50% de los apoyos durante la votación, fabricaremos un sistema con tres pulsadores (uno para cada votante) y una luz que anuncia la aprobación de la propuesta.
 
-![](https://github.com/jjviton/CursoLogica/blob/master/Imagenes/votacion2.png)
+![](https://github.com/jjviton/CursoLogica/blob/master/Imagenes/votacion3.png)
 
 
 La tabla de la verdad del cto de electrónica digital, muestra que la salida solo se pone a valor '1' si la suma de porcentaje de los socios que votan a favor sobrepasa el 50%.
