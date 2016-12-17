@@ -70,7 +70,7 @@ _**Proyecto en ICEStudio y simulación gtkwave:**_ [iceStudio](https://github.co
 
 ###  **3.- Negación.NOT.**
 
-![](https://github.com/jjviton/CursoLogica/blob/master/Imagenes/not_tabla.png)
+
 
 _**Proyecto en ICEStudio y simulación gtkwave:**_ [iceStudio](https://github.com/jjviton/CursoLogica/tree/master/NOT)
 
