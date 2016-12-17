@@ -241,11 +241,13 @@ Este ejercicio no lo voy a simular, acabo de recibir mi placa iCE alhambra y lo 
 ***
 
 **Con esto terminamos esta primera parte del curso de electrónica Digital.**
-**en próximas entregas, analizaremos:**
+**En próximas entregas, analizaremos:**
 
 
 **Simplificación de tablas de la verdad por método de Karnau**
+
 **Implementación de circuitos con solo puertas NAND or puertas NOR**
+
 **Ctos secuenciales**
 
 
